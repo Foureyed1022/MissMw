@@ -1,0 +1,18 @@
+{
+  "partners": [
+    {
+      "id": 1,
+      "name": "Goshen City",
+      "logo": "/sponsors/goshen.jpg",
+      "website": "https://example.com",
+      "tier": "platinum"
+    },
+    {
+      "id": 8,
+      "name": "Partner 8",
+      "logo": "/sponsors/senlain.png",
+      "website": "https://senlainsystems.com",
+      "tier": "silver"
+    }
+  ]
+}
